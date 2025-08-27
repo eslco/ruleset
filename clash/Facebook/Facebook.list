@@ -1,0 +1,99 @@
+# NAME: Facebook
+# AUTHOR: blackmatrix7 x eslco
+# URL: https://githubu.com/eslco/base/raw/main/rule/Clash/Facebook/Facebook.list
+
+# REPO: https://github.com/eslco/base/blob/main/rule/Clash/README.md
+# DOMAIN-SUFFIX: (deduplicated and consolidated)
+# IP-ASN: 1
+# IP-CIDR: 22
+# TOTAL: 108 (updated count)
+
+DOMAIN,connect.facebook.net
+DOMAIN,graph.facebook.com
+
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.org
+DOMAIN-SUFFIX,facebooks.com
+DOMAIN-SUFFIX,fb.me
+
+DOMAIN-SUFFIX,facebook-corp.com
+DOMAIN-SUFFIX,facebook-inc.com
+DOMAIN-SUFFIX,facebookads.com
+DOMAIN-SUFFIX,facebookappcenter.net
+DOMAIN-SUFFIX,facebookawards.com
+DOMAIN-SUFFIX,facebookbrand.com
+DOMAIN-SUFFIX,facebookcareer.com
+DOMAIN-SUFFIX,facebookconnect.com
+DOMAIN-SUFFIX,facebookexchange.com
+DOMAIN-SUFFIX,facebookgames.com
+DOMAIN-SUFFIX,facebookgroups.com
+DOMAIN-SUFFIX,facebookhome.com
+DOMAIN-SUFFIX,facebookinc.com
+DOMAIN-SUFFIX,facebooklive.com
+DOMAIN-SUFFIX,facebooklogin.com
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,facebookmarketingpartner.com
+DOMAIN-SUFFIX,facebookmobile.com
+DOMAIN-SUFFIX,facebooknews.com
+DOMAIN-SUFFIX,facebookpay.com
+DOMAIN-SUFFIX,facebookportal.com
+DOMAIN-SUFFIX,facebooksecurity.net
+DOMAIN-SUFFIX,facebookshop.com
+DOMAIN-SUFFIX,facebookstories.com
+DOMAIN-SUFFIX,facebookwork.com
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fbcdn.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbidb.io
+DOMAIN-SUFFIX,fbinfer.com
+DOMAIN-SUFFIX,fbmessenger.com
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fburl.com
+
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,igcdn.com
+DOMAIN-SUFFIX,m.me
+
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,messenger.com
+
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,oculusvr.com
+
+# DOMAIN-SUFFIX,wa.me
+# DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,zuckerberg.com
+DOMAIN-SUFFIX,zuckerberg.net
+DOMAIN-SUFFIX,zuckerberg.me
+
+# IP-CIDR rules (kept only valid ones)
+# US
+IP-CIDR,108.168.176.192/26,no-resolve
+IP-CIDR,108.168.177.0/27,no-resolve
+IP-CIDR,108.168.180.96/27,no-resolve
+IP-CIDR,108.168.254.65/32,no-resolve
+IP-CIDR,108.168.255.224/32,no-resolve
+IP-CIDR,108.168.255.227/32,no-resolve
+IP-CIDR,108.177.8.0/21,no-resolve
+IP-CIDR,129.134.0.0/17,no-resolve
+IP-CIDR,169.45.248.118/32,no-resolve
+IP-CIDR,173.252.64.0/18,no-resolve
+IP-CIDR,54.162.243.80/32,no-resolve
+IP-CIDR,54.173.34.141/32,no-resolve
+IP-CIDR,54.235.23.242/32,no-resolve
+# DE
+IP-CIDR,3.123.36.126/32,no-resolve
+IP-CIDR,35.157.215.84/32,no-resolve
+IP-CIDR,35.157.217.255/32,no-resolve
+IP-CIDR,52.58.209.134/32,no-resolve
+IP-CIDR,54.93.124.31/32,no-resolve
+# JP
+IP-CIDR,119.235.224.0/24,no-resolve
+IP-CIDR,119.235.232.0/24,no-resolve
+IP-CIDR,119.235.236.0/23,no-resolve
+# IP-ASN
+IP-ASN,32934,no-resolve

@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "rules":
+  [
+    {
+     "domain": [
+       "www.qwant.com",
+       "www.ecosia.org",
+       "www.startpage.com",
+       "www.duckduckgo.com"
+       
+      ]
+    },
+    {"domain_keyword": [
+      "aesin"
+    ]
+    },
+    {
+     "domain_suffix":[
+
+       "qwant.com",
+       "startpage.com",
+       "search.yahoo.com",
+       "duckduckgo.com",
+       "ecosia.org"
+      ]
+    }
+  ]
+}

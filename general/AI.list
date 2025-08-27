@@ -1,0 +1,144 @@
+#! Name: AI
+#! Author: eslco
+#! repo: https://github.com/eslco/base/raw/main/rule/general/AI.list
+#! for study or research use only
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:20:01
+
+# NAME: Claude
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+
+# Cursor IDE
+DOMAIN-SUFFIX,api.cursor.com
+DOMAIN-SUFFIX,cursor.com
+
+DOMAIN-SUFFIX,authenticate.cursor.sh
+DOMAIN-SUFFIX,authenticator.cursor.sh
+DOMAIN-SUFFIX,repo42.cursor.sh
+DOMAIN-SUFFIX,api3.cursor.sh
+DOMAIN-SUFFIX,api2.cursor.sh
+DOMAIN-SUFFIX,api1.cursor.sh
+DOMAIN-SUFFIX,api0.cursor.sh
+DOMAIN-SUFFIX,api.cursor.sh
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,workos.com
+
+#! ChatGPT /cdn-cgi/trace
+#! https://chatgpt.com/cdn-cgi/trace
+DOMAIN-SUFFIX,chat.openai.com
+DOMAIN-SUFFIX,ios.chat.openai.com
+DOMAIN-SUFFIX,ios.chat.openai.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,android.chat.openai.com
+DOMAIN-SUFFIX,android.chat.openai.com.cdn.cloudflare.net
+#! https://chat.openai.com/cdn-cgi/trace
+
+#! Groq API
+DOMAIN-SUFFIX,api.groq.com
+
+DOMAIN,cdn.openai.com
+DOMAIN,api.statsig.com
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,openai-api.arkoselabs.com
+DOMAIN,chat.openai.com.cdn.cloudflare.net
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,cdn.auth0.com
+
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,identrust.com
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,events.statsigapi.net
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,client-api.arkoselabs.com
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-KEYWORD,openai
+# NAME: OpenAI
+# AUTHOR: blackmatrix7
+# Forked REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2024-07-03 22:08:28
+DOMAIN,static.cloudflareinsights.com
+DOMAIN-KEYWORD,openaicom-api
+# 2024-07-03 21.15.28
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,algolia.net
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN-SUFFIX,host.livekit.cloud
+DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,observeit.net
+DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,segment.io
+
+# CiciAI
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,vmweb-va.ciciai.com
+DOMAIN-SUFFIX,mcs-va.ciciai.com
+DOMAIN-SUFFIX,lf-rc1.yhgfb-static.com
+DOMAIN-SUFFIX,itobsnssdk.com
+
+#Others
+# AI
+DOMAIN,ai.google.dev
+DOMAIN,api.githubcopilot.com
+DOMAIN,api.groq.com
+DOMAIN,api.together.xyz
+DOMAIN,bard.google.com
+DOMAIN,console.groq.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,gemini.google.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,sydney.bing.com
+DOMAIN-SUFFIX,ai.azure.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,client-api.arkoselabs.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,events.statsigapi.net
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,grazie.aws.intellij.net
+DOMAIN-SUFFIX,identrust.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,sora.com
+DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN-SUFFIX,opendns.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,bing.com
+DOMAIN-SUFFIX,civitai.com
+DOMAIN-SUFFIX,opera-api.com
+DOMAIN-SUFFIX,turn.livekit.cloud
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,claude
+DOMAIN-KEYWORD,openai
+
+#IP-CIDR
+IP-CIDR,24.199.123.28/32
+IP-CIDR,64.23.132.171/32
+IP-CIDR,172.64.148.171/32
+IP-CIDR,104.18.39.85/32
+IP-CIDR,172.64.155.214/32
+IP-CIDR,104.18.32.42/32

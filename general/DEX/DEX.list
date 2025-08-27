@@ -1,0 +1,53 @@
+# Name: DEX.list
+# URL: https://github.com/eslco/base/raw/main/rule/Clash/DEX/DEX.list
+
+# Related URL: https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Surge/Crypto/Crypto.list
+# Related URL: https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Surge/Cryptocurrency/Cryptocurrency.list
+# Update Time: 2025.05.05   
+# Decentralized Exchange
+
+# Leading No.10 DEX (Data as 250505 from https://cryptorank.io/exchanges )
+DOMAIN-SUFFIX,binance.com 
+DOMAIN-SUFFIX,bitget.com
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,mexc.com
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,www.bitmart.com
+DOMAIN-SUFFIX,bingx.com
+DOMAIN-SUFFIX,www.kucoin.com
+DOMAIN-SUFFIX,www.gate.io
+DOMAIN-SUFFIX,www.gatesites.net
+DOMAIN-SUFFIX,crypto.com
+
+# CoinBase
+DOMAIN-SUFFIX,cb.id
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,coinbase.net
+
+# Binance
+DOMAIN-SUFFIX,www.bmwweb.net
+DOMAIN-SUFFIX,api.binance.com
+DOMAIN-SUFFIX,www.binance.com
+DOMAIN-SUFFIX,binance.com
+
+# OKX
+DOMAIN,www.okx.com
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,wspri.okx.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,wspri.okx.com
+DOMAIN-SUFFIX,wsdexpri.okx.com
+DOMAIN-SUFFIX,wspri.ouyich.biz
+DOMAIN-SUFFIX,wsdexpri.ouyich.biz
+DOMAIN-SUFFIX,wsdexpri.ouyich.show
+DOMAIN-SUFFIX,wspri.ouyich.show
+
+# Bybit
+DOMAIN-SUFFIX,bybit.com
+
+# Gate.io
+DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,gatesites.com
+
+# Biyapay.com
+DOMAIN-SUFFIX,app.biyapay.com
